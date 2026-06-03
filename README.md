@@ -81,3 +81,8 @@ Through this project, I gained hands-on experience with:
 The application was successfully deployed to Amazon EKS using Kubernetes manifests.
 
 The deployment created running pods, the service provisioned an AWS Load Balancer, and the application was accessible publicly through the generated load balancer endpoint.
+
+## Additional Documentation
+
+- [Design Decisions](docs/design-decisions.md)
+- [Troubleshooting Notes](docs/troubleshooting.md)
