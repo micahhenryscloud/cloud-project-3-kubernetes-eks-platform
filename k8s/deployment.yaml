@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: micah-eks-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: micah-eks-app
+  template:
+    metadata:
+      labels:
+        app: micah-eks-app
+    spec:
+      containers:
+        - name: micah-eks-app
+          image: 816625019234.dkr.ecr.eu-west-2.amazonaws.com/micah-docker-app:latest
+          ports:
+            - containerPort: 80
