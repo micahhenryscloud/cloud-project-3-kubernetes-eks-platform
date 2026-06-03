@@ -1,5 +1,9 @@
 # Kubernetes and Amazon EKS Application Platform
 
+## Architecture Diagram
+
+![Architecture Diagram](images/architecture-diagram.png)
+
 ## Overview
 
 This project demonstrates how to deploy a containerised application to Kubernetes and Amazon EKS using Kubernetes Deployments and Services.
